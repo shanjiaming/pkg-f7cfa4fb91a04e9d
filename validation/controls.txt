@@ -1,0 +1,6 @@
+DETECTED hidden-cup 05 • Cup 2
+DETECTED flattened-rim 06 • Rim 3
+DETECTED wrong-parent 04 • Spoke 1
+DETECTED wrong-wall 05 • Cup 1
+DETECTED stationary-cups nonuniform spin
+RESTORED 3.0

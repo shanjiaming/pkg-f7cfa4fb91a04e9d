@@ -1,0 +1,138 @@
+{
+  "RIDGE_REPORT": {
+    "bones": 23,
+    "collections": 12,
+    "counts": {
+      "ARMATURE": 1,
+      "CAMERA": 5,
+      "CURVE": 191,
+      "LIGHT": 4,
+      "MESH": 388
+    },
+    "custom_shapes": [
+      "Blink.L",
+      "Blink.R",
+      "Brow lift.L",
+      "Brow lift.R",
+      "Friendly"
+    ],
+    "intentional_open_edges": {
+      "04 • Lids.L": 256,
+      "04 • Lids.R": 256,
+      "05 • Cup 1": 32,
+      "05 • Cup 2": 32,
+      "05 • Cup 3": 32,
+      "Studio | sweep": 4
+    },
+    "materials": 38,
+    "motion": {
+      "control_sample": [
+        "Palm.L",
+        "Wind",
+        "Head",
+        "Spine"
+      ],
+      "frame_count_with_loop": 97,
+      "left_hand_closest_frame": 46,
+      "left_hand_head_gap_mm": 83.9822,
+      "max_boot_z_mm": 8e-06,
+      "maximum_loop_difference_mm": 1.7e-05,
+      "min_boot_z_mm": 8e-06,
+      "palm_min_max_z_mm": [
+        657.771,
+        1290.792
+      ],
+      "rotor_closest_frame": 83,
+      "rotor_head_gap_mm": 33.6511
+    },
+    "skins_vertex_count_and_mixed": {
+      "01 • Hiking trousers.L": [
+        480,
+        120
+      ],
+      "01 • Hiking trousers.R": [
+        480,
+        120
+      ],
+      "01 • Storm shell": [
+        616,
+        176
+      ],
+      "01 • Storm sleeve.L": [
+        660,
+        300
+      ],
+      "01 • Storm sleeve.R": [
+        660,
+        300
+      ],
+      "02 • Facing": [
+        160,
+        0
+      ],
+      "02 • Neck": [
+        96,
+        32
+      ],
+      "02 • Reinforced knee.L": [
+        224,
+        192
+      ],
+      "02 • Reinforced knee.R": [
+        224,
+        192
+      ],
+      "02 • Shoulder strap.L": [
+        240,
+        41
+      ],
+      "02 • Shoulder strap.R": [
+        240,
+        41
+      ],
+      "03 • Shoulder yoke": [
+        308,
+        88
+      ],
+      "05 • Zip track -1": [
+        160,
+        64
+      ],
+      "05 • Zip track 0": [
+        160,
+        64
+      ],
+      "05 • Zip track 1": [
+        160,
+        64
+      ]
+    },
+    "source_cages": {
+      "boundary_edges": 612,
+      "flipped_edge_pairs": 0,
+      "loose_edges": 0,
+      "loose_points": 0,
+      "multi_face_edges": 0,
+      "polygons": 28698,
+      "triangles": 66300,
+      "vertices": 34238,
+      "zero_area_faces": 0
+    },
+    "version": "5.3.1"
+  },
+  "STATION_REPORT": {
+    "angles_deg": [
+      120.0,
+      120.0,
+      120.0
+    ],
+    "arms_mm": [
+      113.0,
+      113.0,
+      113.0
+    ],
+    "mean_deg_per_frame": 11.25,
+    "peak_step_error_deg": 0.000109,
+    "turns": 3.0
+  }
+}
